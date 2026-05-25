@@ -1,0 +1,26 @@
+/*Diseño de los mensajes de error*/
+.error-message{
+    color: red; /*el texto se pone en rojo*/
+    font-size: 0.8em;/*tamaño del texto*/
+    display: none; /*está oculto por defecto*/
+}
+/*si el campo esta mal, enseña el mensaje*/
+.form-control.is-invalid ~ .error-message {
+    display: block;
+}
+/*Diseño del mensaje que sale con éxito*/
+.success-message {
+    display: none; /*oculto por defecto*/
+    padding: 15px; /*espacio interno*/
+    border-radius: 5px; /*border redondos*/
+    margin-top: 20px; /*espacio arriba*/
+}
+/*controla la posición del formulario*/
+.login-container {
+    max-width: 400px; /*tamaño del ancho*/
+    margin: 100px auto; /*tamaño de arriba y abajo, izquierda y derecha*/
+}
+/*agrega una sombra al contenedor*/
+.card {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /*efecto de tarjeta elevada*/
+}  
